@@ -7,7 +7,7 @@ const PORT = 3001;
 app.use(express.json());
 
 
-app.use("/laptos", (req,res,next)=>{
+app.use("/laptpos", (req,res,next)=>{
 
     console.log("Headers: ",req.headers);
     console.log("Body: ",req.body);
